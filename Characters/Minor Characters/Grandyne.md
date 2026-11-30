@@ -24,6 +24,8 @@
 	*“Well, well, who might this be, young [[Vladoryn]]?” Syre practically glides down the stairs. “You’ve not only shown up uninvited but you’ve also brought an unexpected guest.”*
 [[George]] - Another pest, but... cute, admittedly.
 	*“You speak for the dragon, sorcerer?” Syre purrs. “How quaint. It’s cute how you think you have more control over yourself than he does.”*
+[[Alfoy]] - Old friend.
+	(QUOTE NEEDED)
 [[Reytha]] - Deep grief.
 	(QUOTE NEEDED)
 ### Pets/Animals
