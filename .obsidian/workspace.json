@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Grandyne"
             }
+          },
+          {
+            "id": "256a5b8ab6b66ce5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "25c26496a5a4be1d",
@@ -213,13 +228,23 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "05090b657a404f4b",
+  "active": "4503e477016f45f6",
   "lastOpenFiles": [
+    "Untitled.md",
+    "Characters/Minor Characters/Grandyne.md",
+    "Places and Organizations/Inhumanity Purification Center.md",
+    "Images/Pasted image 20261120095718.png",
+    "Images/Pasted image 20261120094820.png",
+    "Images/Pasted image 20261120094224.png",
+    "Images",
+    "Characters/Pets Animals/Cordelia.md",
+    "Characters/Pets Animals/Bug.md",
+    "Characters/Pets Animals/Beans.md",
+    "Characters/Minor Characters/George.md",
     "Characters/Cerys.md",
     "Characters/Minor Characters/Syre.md",
     "Misc/Dragon Decay.md",
     "Misc",
-    "Characters/Minor Characters/Grandyne.md",
     "Characters/Vladoryn.md",
     "Species/Angel.md",
     "Templates/Species.md",
@@ -239,19 +264,12 @@
     "Templates/Pet Profile.md",
     "Characters/Chea.md",
     "Characters/Perseus.md",
-    "Characters/Chayienne.md",
-    "Characters/Pets Animals/Gleeb.md",
     "Templates",
-    "Characters/The Divine/Samulen.md",
     "Places and Organizations",
-    "Places and Organizations/City of Angels.md",
     "Species",
     "Untitled.canvas",
     "Untitled.base",
     "Characters/Minor Characters",
-    "Characters",
-    "Outline.pdf",
-    "Outline.md",
-    "Untitled 1.md"
+    "Characters"
   ]
 }

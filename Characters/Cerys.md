@@ -13,7 +13,7 @@
 | **Abilities**          | Immortality (without aging)<br>Bat form                               |
 | **Weaknesses**         | Garlic<br>Spilled rice<br>Closed doors<br>Sunlight<br>Mirrors         |
 | **Deceased Relatives** | Unknown Mother<br>Unknown Father                                      |
-| **Living Relatives**   | [[Jarien Orion]]                                                      |
+| **Living Relatives**   | [[Jarien]] Helios                                                     |
 ## Relationships:
 ### The Divine
 [[Solis]] - *They believed, with their full heart, in the Sun Lord, [[Solis]].*

@@ -27,6 +27,10 @@
 	(QUOTE NEEDED) 
 [[Chea]] - Deep concern
 	(QUOTE NEEDED) 
+[[Grandyne]] - Old business partner
+	(QUOTE NEEDED)
+[[Reytha]] - Regret...
+	*"She was a sweet kid, I’m just… I couldn’t help her. Or her father."*
 ### Pets/Animals
 ## History:
 ### Fighting Protests

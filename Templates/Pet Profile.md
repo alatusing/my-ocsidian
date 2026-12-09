@@ -7,13 +7,14 @@
 | Species        |     |
 | **Birthday**   |     |
 | **Age**        |     |
-| **Abilities**  |     |
-| **Weaknesses** |     |
-
-
 ## Relationships:
 ### The Divine
 ### People
 ### Pets/Animals
 ## History:
+
+## Appearance:
+
+|     | <br><br>[Image source](#) |
+| --- | ------------------------- |
 ## Trivia:
