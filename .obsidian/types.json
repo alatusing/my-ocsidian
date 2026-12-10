@@ -1,0 +1,27 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "Deceased Relatives": "multitext",
+    "Living Relatives": "multitext",
+    "Abilities": "multitext",
+    "Weaknesses": "multitext",
+    "Age": "number",
+    "Nicknames": "multitext",
+    "Last Name": "multitext",
+    "Orientation": "multitext",
+    "Pronouns": "multitext",
+    "Birthday": "text",
+    "Type": "multitext",
+    "Species": "multitext",
+    "First Name": "multitext",
+    "Status": "multitext",
+    "Divine Affiliations": "multitext",
+    "Establisher(s)": "multitext",
+    "Place Type": "multitext",
+    "Inhabitants": "multitext",
+    "Place Status": "multitext",
+    "Associations": "multitext"
+  }
+}

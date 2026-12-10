@@ -1,24 +1,45 @@
-## Basic Information
-
-| **Full Name**          | Lord [[Samulen]]                                                       |
-| ---------------------- | ---------------------------------------------------------------------- |
-| **Nicknames**          | Samsam ([[Conleth]])                                                   |
-| **Status**             | Alive                                                                  |
-| Species                | Lord of Water                                                          |
-| **Birthday**           | December 6                                                             |
-| **Age**                | ???                                                                    |
-| **Pronouns**           | He/Sea                                                                 |
-| **Orientation**        | Genderfluid<br>Unlabeled                                               |
-| **Marital Status**     | Soul-Bound ([[Conleth]])                                               |
-| **Abilities**          | Water Manipulation<br>Shapeshifting<br>Merman Form<br>Water Beast Form |
-| **Weaknesses**         | Burns in the sun easily                                                |
-| **Deceased Relatives** |                                                                        |
-| **Living Relatives**   | Sibling - [[Sitar]]<br>Children - [[Hydrofire Church]]                 |
-
+---
+First Name:
+  - Samulen
+Middle Name:
+Last Name:
+Birthday: December 6
+Nicknames:
+  - Samsam
+Status: Alive
+Species:
+  - Lord
+Age:
+Associations:
+  - "[[Hydrofire Church]]"
+Pronouns:
+  - he/him
+  - sea/seas
+Orientation:
+  - Genderfluid
+  - Unlabelled
+Marital Status: Soul-Bound
+Abilities:
+  - Water Manipulation
+  - Shapeshifting
+  - Hybrid Form
+  - Animal Form
+Weaknesses:
+  - Sun
+Deceased Relatives:
+Living Relatives:
+  - "[[Sitar]]"
+  - "[[Hydrofire Church]]"
+Type: divine-ch
+---
 ## Relationships:
 ### The Divine
 ### People
 ### Pets/Animals
+
 ## History:
+## Appearance:
+|     | <br><br>[Image source](#) |
+| --- | ------------------------- |
 ## Trivia:
 * Birthday is celebrated as Water Day in the Hydrofire Church.

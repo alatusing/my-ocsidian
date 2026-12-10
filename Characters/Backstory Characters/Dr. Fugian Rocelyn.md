@@ -1,0 +1,36 @@
+---
+First Name:
+  - Fugian
+Middle Name:
+Last Name:
+  - Rocelyn
+Birthday:
+Nicknames:
+Status:
+  - Deceased
+Species:
+Age:
+Associations:
+  - "[[STUB Inhumanity Purification Center|Inhumanity Purification Center]]"
+Pronouns:
+Orientation:
+Marital Status:
+Abilities:
+Weaknesses:
+Deceased Relatives:
+Living Relatives:
+Type:
+aliases:
+  - Fugian Rocelyn
+  - Rocelyn
+---
+## Relationships:
+### The Divine
+### People
+### Pets/Animals
+
+## History:
+## Appearance:
+|     | <br><br>[Image source](#) |
+| --- | ------------------------- |
+## Trivia:

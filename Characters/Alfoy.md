@@ -1,19 +1,39 @@
-## Basic Information
-
-| **Full Name**          | [[Alfoy]] Carrie Orion                                                        |
-| ---------------------- | ----------------------------------------------------------------------------- |
-| **Nicknames**          | Alfie ([[Perseus]])                                                           |
-| **Status**             | Alive                                                                         |
-| Species                | ???                                                                           |
-| **Birthday**           | August 27                                                                     |
-| **Age**                | ???                                                                           |
-| **Pronouns**           | He/Him                                                                        |
-| **Orientation**        | Transmasc Unlabelled                                                          |
-| **Marital Status**     | Married ([[Perseus]])                                                         |
-| **Abilities**          | Necromancy<br>Dreamwalking                                                    |
-| **Weaknesses**         | Leber Hereditary Optic Neuropathy (LHON)<br>Ischaemic heart disease           |
-| **Deceased Relatives** | Mother - Carrie Orion<br>Father - Frederick Orion<br>Sister - [[Lilia]] Orion |
-| **Living Relatives**   | N/A                                                                           |
+---
+First Name: Alfoy
+Middle Name: Carrie
+Last Name:
+  - Orion
+Birthday: October 15th
+Nicknames:
+  - Alfie (Perseus)
+Status: Alive
+Species:
+  - Unknown
+Age:
+Associations:
+  - "[[Kalris Supports]]"
+Pronouns:
+  - he/him
+Orientation:
+  - Transgender
+  - Transmasc
+  - Unlabelled
+Marital Status: Married
+Abilities:
+  - Necromancy
+  - Dreamwalking
+Weaknesses:
+  - Leber Hereditary Optic Neuropathy (LHON)
+  - Ischaemic Heart Disease
+Deceased Relatives:
+  - "[[Carrie Orion]]"
+  - "[[Frederick Orion]]"
+  - "[[Lilia Frederick Orion]]"
+Living Relatives:
+Type: main-ch
+aliases:
+  - Alfoy
+---
 ## Relationships:
 ### The Divine
 ### People
@@ -27,15 +47,18 @@
 	(QUOTE NEEDED) 
 [[Chea]] - Deep concern
 	(QUOTE NEEDED) 
-[[Grandyne]] - Old business partner
+[[Grandyne Plarin]] - Old business partner
 	(QUOTE NEEDED)
-[[Reytha]] - Regret...
+[[Reytha Plarin]] - Regret...
 	*"She was a sweet kid, I’m just… I couldn’t help her. Or her father."*
 ### Pets/Animals
 ## History:
 ### Fighting Protests
 [[Alfoy]] is rather unpopular in ableist circles. Until he was placed under special protections, he and [[Perseus]] had to worry about kidnapping, vandalism, harassment and other violent crime.
-## Trivia:
+## Appearance:
+|     | <br><br>[Image source](#) |
+| --- | ------------------------- |
+## ## Trivia:
 * [[Alfoy]] does not enjoy using his abilities, only doing so when it would benefit people he cares about.
 * [[Alfoy]], when struggling, has a history of suffering in silence.
 	* Suicide attempts

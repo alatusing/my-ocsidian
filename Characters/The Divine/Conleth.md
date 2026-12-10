@@ -1,24 +1,42 @@
-## Basic Information
-
-| **Full Name**          | Lord [[Conleth]]                                       |
-| ---------------------- | ------------------------------------------------------ |
-| **Nicknames**          | Buoy ([[Samulen]])                                     |
-| **Status**             | Alive                                                  |
-| Species                | Lord of Flame                                          |
-| **Birthday**           | June 27                                                |
-| **Age**                | ???                                                    |
-| **Pronouns**           | He/It                                                  |
-| **Orientation**        | Unlabeled                                              |
-| **Marital Status**     | Soul-Bound [[Samulen]]                                 |
-| **Abilities**          | Fire Manipulation<br>Flight<br>Shapeshifting           |
-| **Weaknesses**         | Poor lung capacity                                     |
-| **Deceased Relatives** |                                                        |
-| **Living Relatives**   | Sibling - [[Sitar]]<br>Children - [[Hydrofire Church]] |
-
+---
+First Name:
+  - Conleth
+Middle Name:
+Last Name:
+Birthday: June 27
+Nicknames:
+Status: Alive
+Species:
+  - Lord
+Age:
+Associations:
+  - "[[Hydrofire Church]]"
+Pronouns:
+  - he/him
+  - it/its
+Orientation:
+  - Unlabelled
+Marital Status: Soul-Bound
+Abilities:
+  - Fire Manipulation
+  - Flight
+  - Shapeshifting
+Weaknesses:
+  - Poor Lung Capacity
+Deceased Relatives:
+Living Relatives:
+  - "[[Sitar]]"
+  - "[[Hydrofire Church]]"
+Type: divine-ch
+---
 ## Relationships:
 ### The Divine
 ### People
 ### Pets/Animals
+
 ## History:
-## Trivia:
+## Appearance:
+|     | <br><br>[Image source](#) |
+| --- | ------------------------- |
+## ## Trivia:
 * Birthday is celebrated as Flame Day in the [[Hydrofire Church]].

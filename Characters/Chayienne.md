@@ -1,19 +1,36 @@
-## Basic Information
-
-| **Full Name**          | [[Chayienne]] Mary Alicost                                                                                                                                                      |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Nicknames**          | Chai ([[Chea]])                                                                                                                                                                 |
-| **Status**             | Alive                                                                                                                                                                           |
-| Species                | Fox-Human                                                                                                                                                                       |
-| **Birthday**           | March 24                                                                                                                                                                        |
-| **Age**                | 27                                                                                                                                                                              |
-| **Pronouns**           | She/Her                                                                                                                                                                         |
-| **Orientation**        | Unlabelled<br>Lesbian                                                                                                                                                           |
-| **Marital Status**     | Married [[Chea]]                                                                                                                                                                |
-| **Abilities**          | Fox Form                                                                                                                                                                        |
-| **Weaknesses**         | Often face plants on the ground trying to pounce on a small animal and has broken her nose because of it (- Ace)<br>Poor temperature regulation, struggles in cold temperatures |
-| **Deceased Relatives** | Father - Peter Alicost                                                                                                                                                          |
-| **Living Relatives**   | Mother - Mary Alicost                                                                                                                                                           |
+---
+First Name: Chayienne
+Middle Name: Mary
+Last Name:
+  - Alicost
+Birthday: March 24
+Nicknames:
+  - Chai (Chea)
+Status: Alive
+Species:
+  - Human-Divergent
+  - Fox
+Age: 27
+Associations:
+Pronouns:
+  - she/her
+Orientation:
+  - Unlabelled
+  - Lesbian
+Marital Status: Married
+Abilities:
+  - Animal Form
+Weaknesses:
+  - Pounce Instinct
+  - Poor Circulation
+Deceased Relatives:
+  - "[[Peter Alicost]]"
+Living Relatives:
+  - "[[Mary Alicost]]"
+Type: main-ch
+aliases:
+  - Chayienne
+---
 ## Relationships:
 ### The Divine
 ### People
@@ -29,5 +46,9 @@
 	(QUOTE NEEDED) 
 ### Pets/Animals
 ## History:
+## Appearance:
+|     | <br><br>[Image source](#) |
+| --- | ------------------------- |
+
 ## Trivia:
 * [[Chayienne]] can be rather shallow and struggles with ditching people she finds boring

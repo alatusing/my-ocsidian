@@ -1,23 +1,41 @@
-## Basic Information
-
-| **Full Name**          | [[Perseus]] Orion Str.                                                                            |
-| ---------------------- | ------------------------------------------------------------------------------------------------- |
-| **Nicknames**          | Perse ([[Alfoy]])                                                                                 |
-| **Status**             | Alive                                                                                             |
-| Species                | [[Angel]] (Limited)                                                                               |
-| **Birthday**           | August 27                                                                                         |
-| **Age**                | ???                                                                                               |
-| **Pronouns**           | All                                                                                               |
-| **Orientation**        | Queer                                                                                             |
-| **Marital Status**     | Married ([[Alfoy]])                                                                               |
-| **Abilities**          | Flight<br>Shapeshifting<br>Night vision                                                           |
-| **Weaknesses**         | Shapeshifting and night vision severely limited due to loss of divinity<br>Poor technology skills |
-| **Deceased Relatives** | Siblings - Deceased Angels                                                                        |
-| **Living Relatives**   | Failed Predecessor - [[Sitar]]                                                                    |
+---
+First Name: Perseus
+Middle Name:
+Last Name:
+  - Orion
+  - "[none]"
+Birthday: August 27
+Nicknames:
+  - Perse (Alfoy)
+Status: Alive
+Species: "[[Angel]]"
+Age:
+Associations:
+  - "[[City of Angels]]"
+Pronouns:
+  - all
+Orientation:
+  - Queer
+Marital Status: Married
+Abilities:
+  - Flight
+  - Shapeshifting
+  - Night Vision
+Weaknesses:
+  - Loss of Divinity
+  - Technology Illiteracy
+Deceased Relatives:
+  - Deceased Angels
+Living Relatives:
+  - "[[Sitar]]"
+Type: main-ch
+aliases:
+  - Perseus
+---
 ## Relationships:
 ### The Divine
 ### People
-[[Raym]] - Sibling they mourn
+[[Raym Slendus]] - Sibling they mourn
 	(QUOTE NEEDED)
 [[Vladoryn]] - Good friend, mild concern
 	(QUOTE NEEDED)

@@ -1,19 +1,36 @@
-## Basic Information
-
-| **Full Name**          | [[Chea]] Ally Alicost<br>*Formerly [[Chea]] Ally Xenarby* |
-| ---------------------- | --------------------------------------------------------- |
-| **Nicknames**          |                                                           |
-| **Status**             | Alive                                                     |
-| Species                | Human                                                     |
-| **Birthday**           | May 5                                                     |
-| **Age**                | 21                                                        |
-| **Pronouns**           | She/They                                                  |
-| **Orientation**        | Nonbinary<br>Pansexual                                    |
-| **Marital Status**     | Married ([[Chayienne]])                                   |
-| **Abilities**          | Painting, sculpting                                       |
-| **Weaknesses**         | Iron deficiency                                           |
-| **Deceased Relatives** | Mother - Jolie Xenarby                                    |
-| **Living Relatives**   | Father - Lionel Xenarby (Estranged)                       |
+---
+First Name: Chea
+Middle Name: Ally
+Last Name:
+  - Alicost
+  - Xenarby
+Birthday: May 5
+Nicknames:
+Status: Alive
+Species: Human
+Age: 21
+Associations:
+  - "[[STUB (SCHOOL_NAME)]]"
+Pronouns:
+  - she/her
+  - they/them
+Orientation:
+  - Nonbinary
+  - Pansexual
+Marital Status: Married
+Abilities:
+  - Painting
+  - Sculpting
+Weaknesses:
+  - Iron Deficiency
+Deceased Relatives:
+  - "[[Jolie Xenarby]]"
+Living Relatives:
+  - "[[Lionel Xenarby]]"
+Type: main-ch
+aliases:
+  - Chea
+---
 ## Relationships:
 ### The Divine
 ### People
@@ -37,7 +54,7 @@ In her past life, [[Chea]] was born to a family who were deeply in debt from rec
 * A sword, engraved with protection sigils from the local church
 * Limited first-aid supplies
 ### Student
-[[Chea]] had began a program at [[(SCHOOL_NAME)]] for an arts degree, and had a job offer for a museum who offered to help cover tuition and materials. This caused her family to kick her out.
+[[Chea]] had began a program at [[STUB (SCHOOL_NAME)]] for an arts degree, and had a job offer for a museum who offered to help cover tuition and materials. This caused her family to kick her out.
 ## Trivia:
 * [[Chea]] struggles with receiving praise.
 * [[Chea]] smokes.

@@ -1,0 +1,26 @@
+{
+  "folderSpecificTemplates": [
+    {
+      "folderPath": "Organizations",
+      "templateName": "T! Organization"
+    },
+    {
+      "folderPath": "Places",
+      "templateName": "T! Place"
+    },
+    {
+      "folderPath": "Characters/Pets Animals",
+      "templateName": "T! Pet"
+    },
+    {
+      "folderPath": "Characters",
+      "templateName": "T! Character"
+    },
+    {
+      "folderPath": "Species",
+      "templateName": "T! Species"
+    }
+  ],
+  "disablePrompt": false,
+  "debug": false
+}

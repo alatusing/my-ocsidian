@@ -1,4 +1,5 @@
 [
   "automatic-linker",
-  "github-sync"
+  "github-sync",
+  "auto-template-trigger"
 ]
