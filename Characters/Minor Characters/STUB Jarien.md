@@ -1,1 +1,35 @@
-Shapeshifting wife
+---
+First Name:
+  - Jarien
+Middle Name:
+Last Name:
+  - Helios
+Birthday:
+Nicknames:
+Status:
+  - Alive
+Species:
+  - Elf
+Age: 88
+Associations:
+Pronouns:
+Orientation:
+Marital Status: Married
+Abilities:
+Weaknesses:
+Deceased Relatives:
+Living Relatives:
+Type:
+aliases:
+---
+## Relationships:
+### The Divine
+### People
+[[Poligh Helios]], [[Berrine Helios]], [[Cerys]]
+### Pets/Animals
+
+## History:
+## Appearance:
+|     | <br><br>[Image source](#) |
+| --- | ------------------------- |
+## Trivia:

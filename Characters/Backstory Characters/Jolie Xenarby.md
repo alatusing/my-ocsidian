@@ -23,6 +23,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
+[[Lionel Xenarby]], [[Chea]]
 ### Pets/Animals
 
 ## History:

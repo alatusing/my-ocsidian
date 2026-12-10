@@ -28,8 +28,8 @@ Weaknesses:
   - "[[Dragon Decay]]"
   - Commitment issues
 Deceased Relatives:
-  - "[[Mrs Smy'ith]]"
-  - "[[Jorial Smy'ith]]"
+  - "[[Loriel Smy'ith]]"
+  - "[[Joriye Smy'ith]]"
 Living Relatives:
   - "[[George Smy'ith]]"
 Type: main-ch
@@ -39,6 +39,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
+[[Joriye Smy'ith]], [[Loriel Smy'ith]]
 [[Cerys]] - Dear spouse
 	*“Yeah, well, never thought I’d love a vampire so much that a day without ‘em makes me feel ruined.”*
 [[Perseus]] - Good friend
@@ -59,7 +60,7 @@ aliases:
 At 27 years old, [[Vladoryn]] is finally able to escape. After leaving the main building, he finds a boat and sailed for two days, until he found a grown-over, abandoned religious building. Three years later, [[Vladoryn]] received a letter from [[George Smy'ith]]. When he arrived at his house, he received a cat -- [[Cordelia]].
 ### Escapism
 [[Vladoryn]] began using casual dating as escapism. This made him realize his commitment issues, and just how alone he was. These relationships would often last less than a week.
-Most notably, one of [[Vladoryn]]'s many casual dates was with a man named [[Starseth]].
+Most notably, one of [[Vladoryn]]'s many casual dates was with a man named [[Starseth Slendus]].
 ### Meeting Cerys
 Thirteen years after meeting [[George Smy'ith]] again, [[Vladoryn]] meets [[Cerys]] in a forest when they were on the run from [[Grandyne Plarin]]. 
 ## Trivia:

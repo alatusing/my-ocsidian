@@ -1,11 +1,15 @@
 ---
 First Name:
+  - Berrine
 Middle Name:
 Last Name:
+  - Helios
 Birthday:
 Nicknames:
 Status:
+  - Deceased
 Species:
+  - Elf
 Age:
 Pronouns:
 Orientation:
@@ -20,6 +24,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
+[[Poligh Helios]], [[Cerys]], [[STUB Jarien]]
 ### Pets/Animals
 
 ## History:

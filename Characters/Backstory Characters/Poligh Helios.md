@@ -1,13 +1,16 @@
 ---
 First Name:
+  - Poligh
 Middle Name:
 Last Name:
+  - Helios
 Birthday:
 Nicknames:
 Status:
+  - Deceased
 Species:
+  - Elf
 Age:
-Associations:
 Pronouns:
 Orientation:
 Marital Status:
@@ -15,13 +18,13 @@ Abilities:
 Weaknesses:
 Deceased Relatives:
 Living Relatives:
-Type:
-  - back-ch
+Type: back-ch
 aliases:
 ---
 ## Relationships:
 ### The Divine
 ### People
+[[Cerys]], [[Berrine Helios]],, [[STUB Jarien]]
 ### Pets/Animals
 
 ## History:

@@ -1,11 +1,16 @@
 ---
 First Name:
+  - Peter
 Middle Name:
 Last Name:
+  - Alicost
 Birthday:
 Nicknames:
 Status:
+  - Deceased
 Species:
+  - Human-Divergent
+  - Fox
 Age:
 Pronouns:
 Orientation:
@@ -20,6 +25,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
+[[Mary Alicost]], [[Chayienne]]
 ### Pets/Animals
 
 ## History:

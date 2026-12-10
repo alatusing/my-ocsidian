@@ -1,10 +1,13 @@
 ---
 First Name:
+  - Reytha
 Middle Name:
 Last Name:
+  - Plarin
 Birthday:
 Nicknames:
 Status:
+  - Deceased
 Species:
 Age:
 Pronouns:
@@ -21,6 +24,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
+[[Grandyne Plarin|Grandyne]], [[Deroth Plarin]]
 ### Pets/Animals
 
 ## History:

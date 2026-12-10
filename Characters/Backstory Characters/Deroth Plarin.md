@@ -1,15 +1,16 @@
 ---
 First Name:
-  - Jorial
+  - Deroth
 Middle Name:
 Last Name:
-  - Smy'ith
+  - Plarin
 Birthday:
 Nicknames:
 Status:
+  - Deceased
 Species:
+  - Vampire
 Age:
-Associations:
 Pronouns:
 Orientation:
 Marital Status:
@@ -17,13 +18,13 @@ Abilities:
 Weaknesses:
 Deceased Relatives:
 Living Relatives:
-Type:
-  - back-ch
+Type: back-ch
 aliases:
 ---
 ## Relationships:
 ### The Divine
 ### People
+[[Reytha Plarin]], [[Grandyne Plarin|Grandyne]]
 ### Pets/Animals
 
 ## History:

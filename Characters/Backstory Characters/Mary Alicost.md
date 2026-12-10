@@ -7,7 +7,10 @@ Last Name:
 Birthday:
 Nicknames:
 Status:
+  - Alive
 Species:
+  - Human-Divergent
+  - Fox
 Age:
 Associations:
 Pronouns:
@@ -23,6 +26,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
+[[Peter Alicost]], [[Chea]], [[Chayienne]]
 ### Pets/Animals
 
 ## History:

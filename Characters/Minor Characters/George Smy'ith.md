@@ -23,8 +23,8 @@ Abilities:
   - Sorcerer
 Weaknesses:
 Deceased Relatives:
-  - "[[Mrs Smy'ith]]"
-  - "[[Jorial Smy'ith]]"
+  - "[[Loriel Smy'ith]]"
+  - "[[Joriye Smy'ith]]"
 Living Relatives:
   - "[[Vladoryn]]"
   - "[[Cerys]]"
@@ -35,8 +35,13 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
+[[Vladoryn]], [[Joriye Smy'ith]], [[Loriel Smy'ith]], [[Cerys]]
 ### Pets/Animals
+[[Cordelia]], [[Beans]]
 ## History:
+## Appearance:
+|     | <br><br>[Image source](#) |
+| --- | ------------------------- |
 ## Trivia:
 
 

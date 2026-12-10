@@ -9,6 +9,7 @@ Nicknames:
 Status:
   - Deceased
 Species:
+  - Human
 Age:
 Associations:
   - "[[STUB Inhumanity Purification Center|Inhumanity Purification Center]]"

@@ -7,7 +7,9 @@ Last Name:
 Birthday:
 Nicknames:
 Status:
+  - Alive
 Species:
+  - Human
 Age:
 Associations:
 Pronouns:
@@ -23,6 +25,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
+[[Jolie Xenarby]], [[Chea]]
 ### Pets/Animals
 
 ## History:

@@ -27,8 +27,8 @@ Abilities:
 Weaknesses:
   - Vampire Weaknesses
 Deceased Relatives:
-  - "[[Mr. Helios]]"
-  - "[[Mrs. Helios]]"
+  - "[[Poligh Helios]]"
+  - "[[Berrine Helios]]"
 Living Relatives:
   - "[[STUB Jarien]]"
 Type: main-ch

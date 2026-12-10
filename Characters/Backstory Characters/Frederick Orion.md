@@ -22,6 +22,7 @@ Type: back-ch
 ## Relationships:
 ### The Divine
 ### People
+[[Carrie Orion]], [[Lilia Frederick Orion|Lilia]], [[Alfoy]]
 ### Pets/Animals
 
 ## History:
