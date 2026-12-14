@@ -14,6 +14,7 @@ Associations:
 Pronouns:
   - she/her
   - they/them
+Pronouns Used: she/her
 Orientation:
   - Nonbinary
   - Pansexual

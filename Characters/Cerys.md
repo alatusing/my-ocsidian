@@ -16,6 +16,7 @@ Age: 80
 Associations:
 Pronouns:
   - all
+Pronouns Used: they/them
 Orientation:
   - Agender
   - Pansexual

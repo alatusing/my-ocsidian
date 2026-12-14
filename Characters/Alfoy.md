@@ -14,6 +14,7 @@ Associations:
   - "[[Kalris Supports]]"
 Pronouns:
   - he/him
+Pronouns Used: he/him
 Orientation:
   - Transgender
   - Transmasc

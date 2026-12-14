@@ -14,6 +14,7 @@ Age: 27
 Associations:
 Pronouns:
   - she/her
+Pronouns Used: she/her
 Orientation:
   - Unlabelled
   - Lesbian

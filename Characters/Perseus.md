@@ -14,6 +14,7 @@ Associations:
   - "[[City of Angels]]"
 Pronouns:
   - all
+Pronouns Used: they/them
 Orientation:
   - Queer
 Marital Status: Married

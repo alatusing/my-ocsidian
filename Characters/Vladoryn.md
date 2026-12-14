@@ -17,6 +17,7 @@ Associations:
   - "[[STUB Inhumanity Purification Center|Inhumanity Purification Center]]"
 Pronouns:
   - all
+Pronouns Used: he/him
 Orientation:
   - Nonbinary
   - Bisexual
