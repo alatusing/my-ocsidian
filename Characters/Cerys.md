@@ -60,8 +60,8 @@ aliases:
 	(QUOTE NEEDED)
 ## History:
 ## Appearance:
-|     | <br><br>[Image source](#) |
-| --- | ------------------------- |
+| ![[Pasted image 20261216095025.png]] | [[Cerys]] is a vampire with pale skin and striking red eyes.<br>Their white hair is often pulled into a loose braid, with two pieces to frame their face remaining.<br>Their neck is often bandaged, accompanied by a blue and gold scarf.<br>They also wear an off-shoulder black and gold shirt.<br>If you look closely, you can see the faint suggestion of freckles on their face...<br>[[Cerys]] has two lobe piercings, always with gold earrings. |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 ## ## Trivia:
 * [[Cerys]] died on July 20th. They were 34.
 * [[Cerys]] has poor alcohol tolerance.

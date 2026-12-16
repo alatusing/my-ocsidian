@@ -35,7 +35,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
-[[Vladoryn]], [[Joriye Smy'ith]], [[Loriel Smy'ith]], [[Cerys]]
+[[Vladoryn]], [[Joriye Smy'ith]], [[Loriel Smy'ith]], [[Cerys]], [[STUB George Partner]]
 ### Pets/Animals
 [[Cordelia]], [[Beans]]
 ## History:

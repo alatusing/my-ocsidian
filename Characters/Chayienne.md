@@ -48,8 +48,7 @@ aliases:
 ### Pets/Animals
 ## History:
 ## Appearance:
-|     | <br><br>[Image source](#) |
-| --- | ------------------------- |
-
+| ![[Pasted image 20261216112751.png]] | Chayienne is a fox-human with purple hair.<br>She has large fox ears and racoon tail dyed hair to frame her face.<br>She has green eyes and a near constant mischevious expression.<br>She often wears a yellow turtleneck with a white scarf. |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 ## Trivia:
 * [[Chayienne]] can be rather shallow and struggles with ditching people she finds boring

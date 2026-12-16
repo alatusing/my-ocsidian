@@ -51,6 +51,10 @@ aliases:
 
 ### Pets/Animals
 ## History:
+
+## Appearance:
+| ![[Pasted image 20261216105014.png]] | [[Perseus]] is an [[angel]] with blonde hair.<br>They have wings just below their ears, often covering bashful or otherwise embarrassing expressions.<br>Their main pair of wings are large, and were tinted yellow at the top before their banishment.<br>Even after banishment, they continue to wear their holy robes.<br>Their eyes are a soft yellow.<br>Their lips and eyelids have hints of holy white. |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 ## Trivia:
 * [[Perseus]] unwinds with various art mediums, including knitting and painting. They tend to use it as escapism as well.
 * [[Perseus]] struggles with comparing themself to others.

@@ -1,0 +1,40 @@
+---
+First Name:
+Middle Name:
+Last Name:
+  - Smy'ith
+Birthday:
+Nicknames:
+Status:
+Species:
+  - Merfolk
+  - Seahorse
+Age:
+Associations:
+  - "[[STUB Sorcerer's Society|Sorcerer's Society]]"
+Pronouns:
+  - he/him
+Pronouns Used: he/him
+Orientation:
+Marital Status:
+Abilities:
+  - Divination
+Weaknesses:
+  - Temperature Sensitivity
+Deceased Relatives:
+Living Relatives:
+Type:
+aliases:
+---
+## Relationships:
+### The Divine
+### People
+[[George Smy'ith]], [[Vladoryn]], [[Cerys]], [[STUB George Child]]
+### Pets/Animals
+
+## History:
+## Appearance:
+|     | Red hair, white eyes |
+| --- | -------------------- |
+## Trivia:
+- Being a seahorse, [[STUB George Partner]] can get pregnant (and has done so before).

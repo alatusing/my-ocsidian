@@ -56,7 +56,7 @@ aliases:
 ### Pets/Animals
 ## History:
 ### Early Life
-[[Vladoryn]] lived in an unnamed village near a river. It grew flowers of pale reds and deep greens, but was attacked due to its dragon inhabitants. 
+[[Vladoryn]] lived in an unnamed village near a river. It grew flowers of pale reds and deep greens, but was attacked due to its [[STUB Dragon|dragon]] inhabitants. 
 ### Inhumanity Purification Center
 At 27 years old, [[Vladoryn]] is finally able to escape. After leaving the main building, he finds a boat and sailed for two days, until he found a grown-over, abandoned religious building. Three years later, [[Vladoryn]] received a letter from [[George Smy'ith]]. When he arrived at his house, he received a cat -- [[Cordelia]].
 ### Escapism
@@ -64,6 +64,12 @@ At 27 years old, [[Vladoryn]] is finally able to escape. After leaving the main 
 Most notably, one of [[Vladoryn]]'s many casual dates was with a man named [[Starseth Slendus]].
 ### Meeting Cerys
 Thirteen years after meeting [[George Smy'ith]] again, [[Vladoryn]] meets [[Cerys]] in a forest when they were on the run from [[Grandyne Plarin]]. 
+
+## Appearance:
+
+| ![[Pasted image 20261216093437.png]] | [[Vladoryn]] is a [[STUB Dragon\|dragon]] with green skin and blue hair.<br>He often ties part of his hair up, letting the rest of it curl and flow down his back.<br>His bangs have a middle part, and he has a defined full beard.<br>His blue horns twist backwards, then upwards again.<br>He has two braids framing his face, sitting in front of his pointed ears.<br>He uses glasses for reading. <br>[[Vladoryn]] is often seen with his wings visible, sporting a white shirt and brown cardigan.<br>His white shirt has a window in it, revealing his larger chest and chest hair. |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
 ## Trivia:
 * [[Vladoryn]] snores loudly.
 * [[Vladoryn]] tends to lose sight of basic safety and self-preservation when those he loves are at risk.
@@ -71,3 +77,4 @@ Thirteen years after meeting [[George Smy'ith]] again, [[Vladoryn]] meets [[Cery
 * [[Vladoryn]] uses his horns as hooks when he needs to carry something.
 * [[Vladoryn]] managed to keep a blanket that his mother gave to him, a quilt of all his old clothes.
 * [[Vladoryn]] likes berry juice.
+* [[Vladoryn]] cannot get high due to overexposure in his youth.

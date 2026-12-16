@@ -57,8 +57,8 @@ aliases:
 ### Fighting Protests
 [[Alfoy]] is rather unpopular in ableist circles. Until he was placed under special protections, he and [[Perseus]] had to worry about kidnapping, vandalism, harassment and other violent crime.
 ## Appearance:
-|     | <br><br>[Image source](#) |
-| --- | ------------------------- |
+| ![[Pasted image 20261216110217.png]] | [[Alfoy]] is of an unknown species with pale skin, likely from malnutrition or similar.<br>He has slightly pointed ears.<br>His blank eyes and distant stare indicate at least partial blindness.<br>He has faint stubble as well as a scar near his eye, unrelated to his blindness or other existing conditions.<br>[[Alfoy]] is often seen wearing a dress shirt with the first few buttons undone with a brown blazer.<br>Through the exposed skin, the marks of his abilities are visible... |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 ## ## Trivia:
 * [[Alfoy]] does not enjoy using his abilities, only doing so when it would benefit people he cares about.
 * [[Alfoy]], when struggling, has a history of suffering in silence.
