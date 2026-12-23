@@ -29,6 +29,7 @@ Deceased Relatives:
 Living Relatives:
   - Unnamed Brother
 Type: minor-ch
+Occupation:
 ---
 ## Relationships:
 ### The Divine

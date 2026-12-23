@@ -29,6 +29,7 @@ Living Relatives:
   - "[[Perseus]]"
   - "[[Sitar]]"
 Type: minor-ch
+Occupation:
 aliases:
   - Raym
 ---

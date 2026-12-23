@@ -24,6 +24,7 @@ Deceased Relatives:
 Living Relatives:
   - "[[Alfoy]]"
 Type: minor-ch
+Occupation:
 aliases:
   - Lilia
 ---

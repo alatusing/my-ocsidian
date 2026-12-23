@@ -14,6 +14,7 @@ Associations:
 Pronouns:
   - she/her
   - they/them
+Pronouns Used: she/her
 Orientation:
   - Nonbinary
   - Pansexual
@@ -28,6 +29,7 @@ Deceased Relatives:
 Living Relatives:
   - "[[Lionel Xenarby]]"
 Type: main-ch
+Occupation: Student (former), Renaissance Art Specialist at a Museum
 aliases:
   - Chea
 ---
@@ -55,6 +57,10 @@ In her past life, [[Chea]] was born to a family who were deeply in debt from rec
 * Limited first-aid supplies
 ### Student
 [[Chea]] had began a program at [[STUB (SCHOOL_NAME)]] for an arts degree, and had a job offer for a museum who offered to help cover tuition and materials. This caused her family to kick her out.
+
+## Appearance:
+| ![[Pasted image 20261216114238.png]] | Chea is a human with warm pink and black hair.<br>She has blue eyes and often appears tired.<br>She often wears a black turtleneck under an off-shoulder sweater, showing off a shoulder tattoo. |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 ## Trivia:
 * [[Chea]] struggles with receiving praise.
 * [[Chea]] smokes.

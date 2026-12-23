@@ -24,7 +24,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
-[[Cerys]], [[Berrine Helios]],, [[STUB Jarien]]
+[[Cerys]], [[Berrine Helios]],, [[STUB Jarien Helios]]
 ### Pets/Animals
 
 ## History:

@@ -8,6 +8,9 @@ Birthday:
 Nicknames:
 Status:
 Species:
+  - Human-Divergent
+  - "[[STUB Dragon]]"
+  - "[[Species/STUB Dragon#Dark Dragons|Dark Dragons]]"
 Age:
 Associations:
 Pronouns:

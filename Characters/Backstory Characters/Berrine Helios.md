@@ -24,7 +24,7 @@ aliases:
 ## Relationships:
 ### The Divine
 ### People
-[[Poligh Helios]], [[Cerys]], [[STUB Jarien]]
+[[Poligh Helios]], [[Cerys]], [[STUB Jarien Helios]]
 ### Pets/Animals
 
 ## History:

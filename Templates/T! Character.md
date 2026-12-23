@@ -9,6 +9,7 @@ Species:
 Age:
 Associations:
 Pronouns:
+Pronouns Used:
 Orientation:
 Marital Status:
 Abilities:
@@ -16,6 +17,7 @@ Weaknesses:
 Deceased Relatives:
 Living Relatives:
 Type:
+Occupation:
 aliases:
 ---
 ## Relationships:

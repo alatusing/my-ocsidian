@@ -1,0 +1,36 @@
+---
+First Name:
+  - Mirabel
+Middle Name:
+Last Name:
+  - Bernadeth
+Birthday:
+Nicknames:
+Status:
+Species:
+  - Human-Divergent
+  - "[[Water Spirit]]"
+Age: 4
+Associations:
+Pronouns:
+Pronouns Used:
+Orientation:
+Marital Status:
+Abilities:
+Weaknesses:
+Deceased Relatives:
+Living Relatives:
+Type:
+Occupation:
+aliases:
+---
+## Relationships:
+### The Divine
+### People
+### Pets/Animals
+
+## History:
+## Appearance:
+|     | <br><br>[Image source](#) |
+| --- | ------------------------- |
+## Trivia:

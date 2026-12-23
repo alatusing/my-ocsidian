@@ -28,6 +28,7 @@ Deceased Relatives:
   - "[[Deroth Plarin]]"
 Living Relatives:
 Type: minor-ch
+Occupation:
 aliases:
   - Grandyne
 ---
