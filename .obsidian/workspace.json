@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/Minor Characters/Grandyne Plarin.md",
+                "file": "Characters/Vladoryn.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Grandyne Plarin"
+              "title": "Vladoryn"
             }
           }
         ]
@@ -199,8 +199,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "4503e477016f45f6",
+  "active": "01aae758552cd259",
   "lastOpenFiles": [
+    "Pasted image 20261213220800.png",
     "Characters/Minor Characters/Grandyne Plarin.md",
     "Characters/Vladoryn.md",
     "Characters/Minor Characters/Starseth Slendus.md",
@@ -226,7 +227,6 @@
     "Characters/Chayienne.md",
     "Characters/Cerys.md",
     "Characters/Perseus.md",
-    "Organizations/STUB Sorcerer's Elite Academy.md",
     "Places",
     "Characters/Backstory Characters",
     "Images/Pasted image 20261120095718.png",
