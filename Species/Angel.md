@@ -1,9 +1,11 @@
-
-| Lifespan               | As long as [[Sitar]] deems them useful |
-| ---------------------- | ---------------------------------- |
-| Vulnerabilities        | Divine Weapons                     |
-| Immunities/Resistances | Poisons                            |
-| Habitat                | [[City of Angels]]                 |
+---
+Lifespan: As long as[Sitar deems them useful
+Vulnerabilities: Divine Weapons
+Immunities/Resistances: Poisons
+Habitat: "[[City of Angels]]"
+Type:
+  - species
+---
 ## Origin
 Angels are forged from stars or angelic reproduction.
 ### Angelic Reproduction

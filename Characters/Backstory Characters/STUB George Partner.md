@@ -24,6 +24,7 @@ Weaknesses:
 Deceased Relatives:
 Living Relatives:
 Type:
+  - back-ch
 Occupation: Advisor of the Sorcerer's Society
 aliases:
 ---

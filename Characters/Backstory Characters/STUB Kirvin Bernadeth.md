@@ -23,6 +23,7 @@ Weaknesses:
 Deceased Relatives:
 Living Relatives:
 Type:
+  - back-ch
 Occupation:
 aliases:
 ---

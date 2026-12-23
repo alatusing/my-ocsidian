@@ -21,6 +21,7 @@ Weaknesses:
 Deceased Relatives:
 Living Relatives:
 Type:
+  - back-ch
 aliases:
   - Fugian Rocelyn
   - Rocelyn

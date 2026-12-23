@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Species/STUB Dragon.md",
+                "file": "Characters/Backstory Characters/Dr. Fugian Rocelyn.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "STUB Dragon"
+              "title": "Dr. Fugian Rocelyn"
             }
           }
         ]
@@ -41,21 +41,8 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
-          },
-          {
-            "id": "4449a0b22114900a",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.16.2"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -211,34 +198,38 @@
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "github-sync:Sync with Remote": false
     }
   },
-  "active": "4449a0b22114900a",
+  "active": "01aae758552cd259",
   "lastOpenFiles": [
-    "Species/STUB Dragon.md",
-    "Characters/Alfoy.md",
-    "Characters/Minor Characters/STUB Elysia Bernadeth.md",
-    "Characters/Backstory Characters/STUB Kirvin Bernadeth.md",
-    "Characters/Backstory Characters/Frederick Orion.md",
+    "Characters/Backstory Characters/Dr. Fugian Rocelyn.md",
+    "Places/City of Angels.md",
+    "Places/Kalris Mansion.md",
+    "Characters/Backstory Characters/STUB George Child.md",
+    "Species/Water Spirit.md",
     "Characters/Backstory Characters/STUB Mirabel Bernadeth.md",
+    "Characters/Backstory Characters/STUB Kirvin Bernadeth.md",
+    "Characters/Backstory Characters/STUB George Partner.md",
+    "Characters/Backstory Characters/Reytha Plarin.md",
+    "Characters/Backstory Characters/Poligh Helios.md",
+    "Characters/Minor Characters/George Smy'ith.md",
+    "Characters/Pets Animals/Beans.md",
+    "Characters/The Divine/Sitar.md",
+    "Characters/Alfoy.md",
+    "Misc/Dragon Decay.md",
+    "Organizations/STUB (SCHOOL_NAME).md",
+    "Species/STUB Dragon.md",
+    "Species/Angel.md",
+    "Characters/Minor Characters/STUB Elysia Bernadeth.md",
+    "Characters/Backstory Characters/Frederick Orion.md",
     "Picrews.md",
     "Tiefling.md",
     "Characters/Minor Characters/STUB Jarien Helios.md",
     "Characters/Minor Characters/Raym Slendus.md",
     "Templates/T! Character.md",
     "Characters/Cerys.md",
-    "Characters/Vladoryn.md",
-    "Characters/Perseus.md",
-    "Characters/Chea.md",
-    "Characters/Chayienne.md",
-    "Characters/Backstory Characters/Reytha Plarin.md",
-    "Characters/Backstory Characters/STUB George Partner.md",
-    "Characters/Minor Characters/Grandyne Plarin.md",
-    "Characters/Minor Characters/George Smy'ith.md",
-    "Characters/Minor Characters/Lilia Frederick Orion.md",
-    "Characters/Minor Characters/Starseth Slendus.md",
-    "Untitled.md",
     "Images/Pasted image 20261216114238.png",
     "Images/Pasted image 20261216112751.png",
     "Images/Pasted image 20261216110217.png",
@@ -246,9 +237,6 @@
     "Images/Pasted image 20261216095025.png",
     "Images/Pasted image 20261216093437.png",
     "Pasted image 20261213220800.png",
-    "Characters/Backstory Characters/Poligh Helios.md",
-    "Characters/Backstory Characters/Berrine Helios.md",
-    "Characters/Backstory Characters/Peter Alicost.md",
     "Places",
     "Characters/Backstory Characters",
     "Images/Pasted image 20261120095718.png",
