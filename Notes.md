@@ -1,0 +1,3 @@
+- [[George Smy'ith|George]] and [[Vladoryn]] are five years apart.
+- There is a 35-year skip between part one and present day.
+- 

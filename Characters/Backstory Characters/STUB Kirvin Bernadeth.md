@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Bernadeth
-Birthday:
+Birthday: April 18
 Nicknames:
   - Kirrie
 Status:

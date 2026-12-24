@@ -4,7 +4,7 @@ Middle Name: Ally
 Last Name:
   - Alicost
   - Xenarby
-Birthday: May 5
+Birthday: 2005-05-05
 Nicknames:
 Status: Alive
 Species: Human

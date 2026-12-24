@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Orion
-Birthday:
+Birthday: February 2
 Nicknames:
 Status:
   - Deceased

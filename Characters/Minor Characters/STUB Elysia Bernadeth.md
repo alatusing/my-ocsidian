@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Bernadeth
-Birthday:
+Birthday: June 17
 Nicknames:
 Status:
   - Alive

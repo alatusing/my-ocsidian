@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Plarin
-Birthday:
+Birthday: February 18
 Nicknames:
   - Syre
 Status: Deceased

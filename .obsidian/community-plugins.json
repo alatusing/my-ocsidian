@@ -1,5 +1,8 @@
 [
   "automatic-linker",
   "github-sync",
-  "auto-template-trigger"
+  "auto-template-trigger",
+  "datetime-language-changer",
+  "human-readable-dates",
+  "obsidian-tasks-plugin"
 ]

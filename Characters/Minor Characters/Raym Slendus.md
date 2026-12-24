@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Slendus
-Birthday: February 16th
+Birthday: February 16
 Nicknames:
   - Rayie
 Status: Alive

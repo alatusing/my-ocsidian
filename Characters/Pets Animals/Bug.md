@@ -5,7 +5,7 @@ Nicknames:
 Status: Deceased
 Species:
   - Cat
-Birthday:
+Birthday: May 13
 Age:
 Type: pet-ch
 ---

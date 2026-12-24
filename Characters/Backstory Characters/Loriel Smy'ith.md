@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Smy'ith
-Birthday:
+Birthday: September 14
 Nicknames:
 Status:
   - Deceased

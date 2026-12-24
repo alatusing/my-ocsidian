@@ -3,7 +3,7 @@ First Name:
   - Samulen
 Middle Name:
 Last Name:
-Birthday: December 6
+Birthday: 1603-12-06
 Nicknames:
   - Samsam
 Status: Alive

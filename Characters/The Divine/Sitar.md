@@ -3,7 +3,7 @@ First Name:
   - Sitar
 Middle Name:
 Last Name:
-Birthday: November 6
+Birthday: 1525-11-06
 Nicknames:
   - God of Gods
 Status: Alive

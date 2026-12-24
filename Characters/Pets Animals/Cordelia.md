@@ -5,7 +5,7 @@ Nicknames:
 Status: Alive
 Species:
   - Cat
-Birthday:
+Birthday: January 22
 Age: 4
 Type: pet-ch
 ---

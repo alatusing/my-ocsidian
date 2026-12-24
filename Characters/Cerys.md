@@ -3,7 +3,7 @@ First Name: Cerys
 Middle Name: Lauren
 Last Name:
   - Helios
-Birthday: May 3
+Birthday: 1946-05-03
 Nicknames:
   - Sunflower (Vladoryn)
   - My Child (Grandyne)

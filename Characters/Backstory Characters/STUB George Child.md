@@ -2,7 +2,7 @@
 First Name:
 Middle Name:
 Last Name:
-Birthday:
+Birthday: July 7
 Nicknames:
 Status:
 Species:

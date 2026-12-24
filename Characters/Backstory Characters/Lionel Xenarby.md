@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Xenarby
-Birthday:
+Birthday: May 18
 Nicknames:
 Status:
   - Alive

@@ -3,7 +3,7 @@ First Name:
   - Luneir
 Middle Name:
 Last Name:
-Birthday: July 11
+Birthday: 1602-07-11
 Nicknames:
   - Lune (Solis)
 Status: Alive

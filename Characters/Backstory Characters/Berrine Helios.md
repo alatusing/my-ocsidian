@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Helios
-Birthday:
+Birthday: August 19
 Nicknames:
 Status:
   - Deceased

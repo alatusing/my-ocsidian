@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Orion
-Birthday:
+Birthday: November 2
 Nicknames:
 Status:
 Species:

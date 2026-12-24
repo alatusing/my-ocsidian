@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Helios
-Birthday:
+Birthday: March 3
 Nicknames:
 Status:
   - Alive

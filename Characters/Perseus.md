@@ -4,12 +4,12 @@ Middle Name:
 Last Name:
   - Orion
   - "[none]"
-Birthday: August 27
+Birthday: 1825-08-27
 Nicknames:
   - Perse (Alfoy)
 Status: Alive
 Species: "[[Angel]]"
-Age:
+Age: 201
 Associations:
   - "[[City of Angels]]"
 Pronouns:

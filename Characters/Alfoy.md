@@ -3,15 +3,14 @@ First Name: Alfoy
 Middle Name: Carrie
 Last Name:
   - Orion
-Birthday: October 15th
+Birthday: 1968-02-03
 Nicknames:
   - Alfie (Perseus)
 Status: Alive
 Species:
-  - Unknown
   - Human-Divergent
   - "[[Species/STUB Dragon#Dark Dragons|Dark Dragons]]"
-Age:
+Age: 58
 Associations:
   - "[[Kalris Supports]]"
 Pronouns:

@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Rocelyn
-Birthday:
+Birthday: February 4
 Nicknames:
 Status:
   - Deceased

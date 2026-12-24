@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Bernadeth
-Birthday:
+Birthday: March 23
 Nicknames:
 Status:
 Species:

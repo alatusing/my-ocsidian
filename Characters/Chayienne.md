@@ -3,7 +3,7 @@ First Name: Chayienne
 Middle Name: Mary
 Last Name:
   - Alicost
-Birthday: March 24
+Birthday: 1999-03-24
 Nicknames:
   - Chai (Chea)
 Status: Alive

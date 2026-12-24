@@ -7,8 +7,8 @@ Nicknames:
   - Little Brother (Vladoryn)
 Status: Alive
 Species: Human-Divergent
-Birthday:
-Age:
+Birthday: January 20
+Age: 76
 Associations:
   - "[[STUB Sorcerer's Society]]"
   - "[[STUB Sorcerer's Elite Academy]]"

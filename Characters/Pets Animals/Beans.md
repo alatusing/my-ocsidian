@@ -6,7 +6,7 @@ Nicknames:
 Status: Alive
 Species:
   - Cat
-Birthday:
+Birthday: October 6
 Age: 2
 Type: pet-ch
 ---

@@ -3,7 +3,7 @@ First Name:
   - Conleth
 Middle Name:
 Last Name:
-Birthday: June 27
+Birthday: 1603-06-27
 Nicknames:
 Status: Alive
 Species:
@@ -29,7 +29,7 @@ Living Relatives:
   - "[[Hydrofire Church]]"
 Type: divine-ch
 ---
-## Relationships:
+6## Relationships:
 ### The Divine
 ### People
 ### Pets/Animals

@@ -4,7 +4,7 @@ First Name:
 Middle Name: Frederick
 Last Name:
   - Orion
-Birthday:
+Birthday: April 20
 Nicknames:
 Status: Deceased
 Species:

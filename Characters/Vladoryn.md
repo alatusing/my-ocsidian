@@ -6,7 +6,7 @@ Middle Name: Loriel
 Last Name:
   - Helios
   - Smy'ith
-Birthday: August 2
+Birthday: 1950-08-02
 Nicknames:
   - Snapdragon (Cerys)
   - Vlad (George)

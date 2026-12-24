@@ -3,7 +3,7 @@ First Name:
   - Solis
 Middle Name:
 Last Name:
-Birthday: April 16
+Birthday: 1602-04-16
 Nicknames:
   - Soul (Luneir)
 Status: Alive

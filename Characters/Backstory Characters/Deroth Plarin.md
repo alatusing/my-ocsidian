@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Plarin
-Birthday:
+Birthday: November 29
 Nicknames:
 Status:
   - Deceased

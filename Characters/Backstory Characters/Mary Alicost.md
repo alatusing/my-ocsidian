@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Alicost
-Birthday:
+Birthday: August 1
 Nicknames:
 Status:
   - Alive

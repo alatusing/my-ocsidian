@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/Backstory Characters/Dr. Fugian Rocelyn.md",
+                "file": "Characters/Alfoy.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Dr. Fugian Rocelyn"
+              "title": "Alfoy"
+            }
+          },
+          {
+            "id": "12445e623062883e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Characters/The Divine/Conleth.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Conleth"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "25c26496a5a4be1d",
@@ -202,34 +220,34 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "01aae758552cd259",
+  "active": "12445e623062883e",
   "lastOpenFiles": [
-    "Characters/Backstory Characters/Dr. Fugian Rocelyn.md",
-    "Places/City of Angels.md",
-    "Places/Kalris Mansion.md",
-    "Characters/Backstory Characters/STUB George Child.md",
-    "Species/Water Spirit.md",
+    "Characters/The Divine/Luneir.md",
+    "Characters/The Divine/Samulen.md",
+    "Characters/The Divine/Sitar.md",
+    "Characters/The Divine/Solis.md",
+    "Characters/Alfoy.md",
+    "Characters/The Divine/Conleth.md",
+    "Characters/Chayienne.md",
+    "Characters/Cerys.md",
+    "Characters/Chea.md",
+    "Characters/Perseus.md",
+    "Notes.md",
+    "Characters/Vladoryn.md",
+    "Characters/Pets Animals/Gleeb.md",
+    "Characters/Pets Animals/Cordelia.md",
+    "Characters/Pets Animals/Bug.md",
+    "Characters/Pets Animals/Beans.md",
     "Characters/Backstory Characters/STUB Mirabel Bernadeth.md",
     "Characters/Backstory Characters/STUB Kirvin Bernadeth.md",
     "Characters/Backstory Characters/STUB George Partner.md",
+    "Characters/Backstory Characters/STUB George Child.md",
     "Characters/Backstory Characters/Reytha Plarin.md",
     "Characters/Backstory Characters/Poligh Helios.md",
-    "Characters/Minor Characters/George Smy'ith.md",
-    "Characters/Pets Animals/Beans.md",
-    "Characters/The Divine/Sitar.md",
-    "Characters/Alfoy.md",
-    "Misc/Dragon Decay.md",
-    "Organizations/STUB (SCHOOL_NAME).md",
-    "Species/STUB Dragon.md",
-    "Species/Angel.md",
-    "Characters/Minor Characters/STUB Elysia Bernadeth.md",
-    "Characters/Backstory Characters/Frederick Orion.md",
-    "Picrews.md",
-    "Tiefling.md",
-    "Characters/Minor Characters/STUB Jarien Helios.md",
-    "Characters/Minor Characters/Raym Slendus.md",
-    "Templates/T! Character.md",
-    "Characters/Cerys.md",
+    "Characters/Backstory Characters/Peter Alicost.md",
+    "Characters/Backstory Characters/Mary Alicost.md",
+    "Characters/Backstory Characters/Loriel Smy'ith.md",
+    "Characters/Backstory Characters/Lionel Xenarby.md",
     "Images/Pasted image 20261216114238.png",
     "Images/Pasted image 20261216112751.png",
     "Images/Pasted image 20261216110217.png",

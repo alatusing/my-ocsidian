@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Alicost
-Birthday:
+Birthday: April 14
 Nicknames:
 Status:
   - Deceased

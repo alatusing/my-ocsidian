@@ -4,7 +4,7 @@ First Name:
 Middle Name:
 Last Name:
   - Xenarby
-Birthday:
+Birthday: January 8
 Nicknames:
 Status:
 Species:

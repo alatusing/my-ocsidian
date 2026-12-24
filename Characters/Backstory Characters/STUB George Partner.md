@@ -3,11 +3,12 @@ First Name:
 Middle Name:
 Last Name:
   - Smy'ith
-Birthday:
+Birthday: February 1
 Nicknames:
 Status:
+  - Alive
 Species:
-  - Merfolk
+  - "[[Water Spirit]]"
   - Seahorse
 Age:
 Associations:
