@@ -14,8 +14,8 @@ Associations:
   - "[[Church of the Time Lords]]"
 Pronouns:
   - he/him
-  - they/them
   - she/her
+Pronouns Used: she/her
 Orientation:
   - Genderfluid
   - Bisexual
@@ -39,6 +39,6 @@ Type: divine-ch
 
 ## History:
 ## Appearance:
-|     | <br><br>[Image source](#) |
-| --- | ------------------------- |
+| ![[Pasted image 20261223190308.png]] | Solis' main form is androgynous with dark skin and orange eyes with star pupils.<br>Her hair is pulled into two buns, and is often accessorized with a crown of daisies.<br>They wear a shoulderless dress.<br>They often seem to sparkle. |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 ## Trivia:

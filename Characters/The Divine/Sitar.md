@@ -47,7 +47,7 @@ Type: divine-ch
 
 ## History:
 ## Appearance:
-|     | <br><br>[Image source](#) |
-| --- | ------------------------- |
+| ![[Pasted image 20261223185330.png]] | [[Sitar]] often takes on a very feminine form with dark skin, fluffy pink hair and beige horns.<br>A monocle often is work over one eye with a + for the pupil, while the other is simply a straight line.<br>She has a lightning scar over one arm, and wears a sleeveless white turtlenecked dress with gold beaded necklace.<br>Her freckles reflect the stars. |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 ## ## Trivia:
 * Despite denying Her angels of it, [[Sitar]] has been with many humans.

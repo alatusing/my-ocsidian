@@ -15,6 +15,7 @@ Associations:
 Pronouns:
   - he/him
   - sea/seas
+Pronouns Used: he/him
 Orientation:
   - Genderfluid
   - Unlabelled
@@ -39,7 +40,8 @@ Type: divine-ch
 
 ## History:
 ## Appearance:
-|     | <br><br>[Image source](#) |
-| --- | ------------------------- |
+| ![[Pasted image 20261223190917.png]] | Samulen has mid-length blue hair, part of it grown out and pulled into a braid.<br>His bright eyes are framed by markings similar to gills just below, and a narwhal-like horn from his forehead.<br>He often wears a low-cut tank top. |
+| ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
 ## Trivia:
 * Birthday is celebrated as Water Day in the Hydrofire Church.
