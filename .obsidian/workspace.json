@@ -6,6 +6,7 @@
       {
         "id": "9ac3339081ed7be5",
         "type": "tabs",
+        "dimension": 50,
         "children": [
           {
             "id": "01aae758552cd259",
@@ -30,7 +31,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/The Divine/Luneir.md",
+                "file": "Notes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +39,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Luneir"
+              "title": "Notes"
             }
           }
         ],
@@ -47,6 +48,7 @@
       {
         "id": "25c26496a5a4be1d",
         "type": "tabs",
+        "dimension": 50,
         "children": [
           {
             "id": "4503e477016f45f6",
@@ -222,8 +224,13 @@
   },
   "active": "12445e623062883e",
   "lastOpenFiles": [
+    "Picrews.md",
+    "Characters/Alfoy.md",
+    "Characters/Vladoryn.md",
+    "Notes.md",
+    "Images/Picrews/Pasted image 20261223190917.png",
+    "Characters/The Divine/Luneir.md",
     "Characters/The Divine/Samulen.md",
-    "Pasted image 20261223190917.png",
     "Characters/The Divine/Solis.md",
     "Images/Picrews/Pasted image 20261223190308.png",
     "Characters/The Divine/Sitar.md",
@@ -237,16 +244,11 @@
     "Images/Picrews/Pasted image 20261216110217.png",
     "Images/Picrews/Pasted image 20261216112751.png",
     "Images/Picrews",
-    "Characters/Alfoy.md",
     "Characters/Cerys.md",
     "Characters/Chayienne.md",
     "Characters/Chea.md",
     "Characters/Perseus.md",
-    "Characters/Vladoryn.md",
-    "Picrews.md",
     "Characters/The Divine/Conleth.md",
-    "Characters/The Divine/Luneir.md",
-    "Notes.md",
     "Characters/Pets Animals/Gleeb.md",
     "Characters/Pets Animals/Cordelia.md",
     "Characters/Pets Animals/Bug.md",

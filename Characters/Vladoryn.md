@@ -38,7 +38,7 @@ Occupation: House-Husband
 aliases:
   - Vladoryn
 ---
-## Relationships:
+ ## Relationships:
 ### The Divine
 ### People
 [[Joriye Smy'ith]], [[Loriel Smy'ith]]
