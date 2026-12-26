@@ -44,6 +44,12 @@
     "TQ_show_task_count": "checkbox",
     "TQ_show_toolbar": "checkbox",
     "TQ_show_tree": "checkbox",
-    "TQ_show_urgency": "checkbox"
+    "TQ_show_urgency": "checkbox",
+    "Idea Type": "multitext",
+    "Song": "multitext",
+    "Song Artists": "multitext",
+    "Involved Characters": "multitext",
+    "Idea Status": "multitext",
+    "Inspiration": "multitext"
   }
 }

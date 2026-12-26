@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/Alfoy.md",
+                "file": "Ideas/Baking Cookies for My Love!.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,28 +22,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Alfoy"
-            }
-          },
-          {
-            "id": "12445e623062883e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Notes"
+              "title": "Baking Cookies for My Love!"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "25c26496a5a4be1d",
@@ -222,12 +204,21 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "12445e623062883e",
+  "active": "01aae758552cd259",
   "lastOpenFiles": [
+    "Ideas/Baking Cookies for My Love!.md",
+    "Ideas/Self-Punishment.md",
+    "Ideas/Up And Down.md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "Ideas/Divine Punishment.md",
+    "Templates/T! Idea.md",
+    "Templates/T! Species.md",
     "Picrews.md",
+    "Ideas",
+    "Notes.md",
     "Characters/Alfoy.md",
     "Characters/Vladoryn.md",
-    "Notes.md",
     "Images/Picrews/Pasted image 20261223190917.png",
     "Characters/The Divine/Luneir.md",
     "Characters/The Divine/Samulen.md",
@@ -254,13 +245,6 @@
     "Characters/Pets Animals/Bug.md",
     "Characters/Pets Animals/Beans.md",
     "Characters/Backstory Characters/STUB Mirabel Bernadeth.md",
-    "Characters/Backstory Characters/STUB Kirvin Bernadeth.md",
-    "Characters/Backstory Characters/STUB George Partner.md",
-    "Characters/Backstory Characters/STUB George Child.md",
-    "Characters/Backstory Characters/Reytha Plarin.md",
-    "Characters/Backstory Characters/Poligh Helios.md",
-    "Characters/Backstory Characters/Peter Alicost.md",
-    "Characters/Backstory Characters/Mary Alicost.md",
     "Places",
     "Characters/Backstory Characters",
     "Images",
@@ -268,7 +252,6 @@
     "Characters/Pets Animals",
     "Characters/The Divine",
     "Templates",
-    "Organizations",
     "Untitled.canvas"
   ]
 }

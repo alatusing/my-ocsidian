@@ -19,6 +19,10 @@
     {
       "folderPath": "Species",
       "templateName": "T! Species"
+    },
+    {
+      "folderPath": "Ideas",
+      "templateName": "T! Idea"
     }
   ],
   "disablePrompt": false,
